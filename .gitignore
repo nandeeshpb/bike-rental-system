@@ -1,0 +1,28 @@
+# Environment variables (contains sensitive data)
+.env
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/logs/
+
+# Uploads
+/uploads/
+/var/
+
+# Cache
+/cache/
+/tmp/
